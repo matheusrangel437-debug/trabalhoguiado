@@ -1,0 +1,56 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+font-family: 'Segoe UI', Arial, sans-serif;
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+background: linear-gradient(135deg, #1e3c72, #2a5298);
+padding: 20px;
+}
+.card {
+background: #fff;
+width: 100%;
+max-width: 420px;
+padding: 32px;
+border-radius: 12px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+h1 { text-align: center; color: #1e3c72; margin-bottom: 24px; }
+label { display: block; font-weight: 600; color: #333; margin-bottom: 6px; }
+input {
+width: 100%;
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 8px;
+font-size: 15px;
+margin-bottom: 16px;
+}
+input:focus { outline: none; border-color: #2a5298; }
+button {
+width: 100%;
+padding: 12px;
+border: none;
+border-radius: 8px;
+background: #2a5298;
+color: #fff;
+font-size: 16px;
+font-weight: 600;
+cursor: pointer;
+}
+button:hover { background: #1e3c72; }
+button:disabled { background: #999; cursor: wait; }
+.mensagem { margin-top: 16px; text-align: center; font-weight: 600; min-height: 20px; }
+.mensagem.erro { color: #c0392b; }
+.mensagem.sucesso { color: #27ae60; }
+.info { width: 100%; border-collapse: collapse; margin-bottom: 24px; }
+.info th, .info td {
+text-align: left;
+
+padding: 10px 8px;
+border-bottom: 1px solid #eee;
+font-size: 14px;
+vertical-align: top;
+}
+.info th { color: #555; width: 45%; }
+.hash { word-break: break-all; font-family: monospace; font-size: 12px; }
